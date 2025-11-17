@@ -32,7 +32,10 @@ class Main {
             } else if(command == 2) {
                 contatos.lerContatos();
             } else if(command == 3) {
+                System.out.print("Nome: ");
+                String nome = scan_nome.nextLine();
                 
+                contatos.excluirContato(nome);
             } else if(command == 4) {
                 System.out.print("\033[H\033[2J");
                 menu();
